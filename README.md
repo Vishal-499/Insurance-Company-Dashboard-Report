@@ -1,10 +1,10 @@
 # Shield Insurance Analysis Dashboard
 
 ## 🔗 Dashboard Link
-[![View Dashboard](https://img.shields.io/badge/PowerBI-Dashboard-yellow?style=for-the-badge&logo=powerbi)](
+[![View Dashboard](https://img.shields.io/badge/Dashboard-Link-yellow?style=for-the-badge&logo=powerbi)](
 https://app.powerbi.com/view?r=eyJrIjoiNzFmOWRkNmEtYTkyNC00Y2FjLTk1YmEtNjg3YWU3ZWNlNmM3IiwidCI6ImZjYjQ1ZGJlLTNhNTktNDg1Zi1hMGEyLTEzZWJhZjI3NDE1YiJ9
 )
-https://app.powerbi.com/view?r=eyJrIjoiNzFmOWRkNmEtYTkyNC00Y2FjLTk1YmEtNjg3YWU3ZWNlNmM3IiwidCI6ImZjYjQ1ZGJlLTNhNTktNDg1Zi1hMGEyLTEzZWJhZjI3NDE1YiJ9
+
 ## Overview
 This Power BI dashboard analyzes Shield Insurance's business performance across revenue, customers, policies, sales channels, cities, and age groups. It helps stakeholders identify growth opportunities and make data-driven decisions. 【1-b3efda】
 
